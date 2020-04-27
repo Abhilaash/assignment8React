@@ -84,7 +84,7 @@ class App extends Component {
         </div>
         <div>
     			<p>
-          Assignment 8 Collaboration Summary: Abhilaash worked on the React JS front end and Edwin worked on the tomcat backend. Github Repos: <a href="https://github.com/eahnj/swe432-herokureact"> Front end </a> and <a href="https://github.com/eahnj/swe432-servlet"> Back end (the echo file)</a>
+          Assignment 8 Collaboration Summary: Abhilaash worked on the React JS front end and Edwin worked on the tomcat backend. Github Repos: <a href="https://github.com/Abhilaash/assignment8React"> Front end </a> and <a href="https://github.com/Abhilaash/assignment8Servlet"> Back end (the echo file)</a>
     			</p>
     			<p>
           <br/>
