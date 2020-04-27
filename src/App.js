@@ -80,11 +80,11 @@ class App extends Component {
       <div id = "container">
         <div>
           <h1>Abhilaash Velamati and Edwin Ahn</h1>
-          <h2> Assignment 7 </h2>
+          <h2> Assignment 8 </h2>
         </div>
         <div>
     			<p>
-          Assignment 7 Collaboration Summary: Abhilaash worked on the React JS front end and Edwin worked on the tomcat backend. Github Repos: <a href="https://github.com/eahnj/swe432-herokureact"> Front end </a> and <a href="https://github.com/eahnj/swe432-servlet"> Back end (the echo file)</a>
+          Assignment 8 Collaboration Summary: Abhilaash worked on the React JS front end and Edwin worked on the tomcat backend. Github Repos: <a href="https://github.com/eahnj/swe432-herokureact"> Front end </a> and <a href="https://github.com/eahnj/swe432-servlet"> Back end (the echo file)</a>
     			</p>
     			<p>
           <br/>
