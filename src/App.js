@@ -1,7 +1,7 @@
 import React, { Component } from "react";
 import { Paper, Button } from '@material-ui/core';
 
-const publicURL = 'https://swe432-assign8servlet.herokuapp.com/';
+const publicURL = 'https://swe432-assign8servlet.herokuapp.com';
 var bestPizza = null;
 var serviceSpeedManhattan = null;
 var serviceSpeedBlaze = null;
