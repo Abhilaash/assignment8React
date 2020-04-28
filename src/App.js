@@ -85,10 +85,9 @@ class App extends Component {
         <div>
     			<p>
             Assignment 8 Collaboration Summary: Abhilaash worked on the React JS front end and Edwin worked on the tomcat backend. Abhilaash also worked on the tomcat servlet to read the data Edwin was saving to an xml file. Github Repos: <a href="https://github.com/Abhilaash/assignment8React"> Front end </a> and <a href="https://github.com/Abhilaash/assignment8Servlet"> Back end (the echo file)</a>
-            The <a href = "https://swe432-assign8servlet.herokuapp.com/xmlData">persistance data webpage</a>. This shows teh aggregate data and all of the data inputted so far. The project will also ignore any reviews that have certain bad words in them.  
+            The <a href = "https://swe432-assign8servlet.herokuapp.com/xmlData">persistance data webpage</a>. This shows teh aggregate data and all of the data inputted so far. The project will also ignore any reviews that have certain bad words in them.
           </p>
     			<p>
-          <br/>
     			Please fill out the following survey to the best of your ability and answer all of the questions.
     			<br/>
     			</p>
