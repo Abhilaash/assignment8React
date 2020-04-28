@@ -79,8 +79,8 @@ class App extends Component {
     return (
       <div id = "container">
         <div>
-          <h1>Abhilaash Velamati and Edwin Ahn</h1>
-          <h2> Assignment 8 </h2>
+          <h2>Abhilaash Velamati and Edwin Ahn</h2>
+          <h3> Assignment 8 </h3>
         </div>
         <div>
     			<p>
@@ -89,7 +89,6 @@ class App extends Component {
           </p>
     			<p>
     			Please fill out the following survey to the best of your ability and answer all of the questions.
-    			<br/>
     			</p>
         </div>
 
